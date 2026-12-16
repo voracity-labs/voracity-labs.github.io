@@ -4,294 +4,174 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Voracity Labs</title>
-  <meta name="description" content="Voracity Labs">
+  <meta name="description" content="Voracity Labs builds software ventures. The first is Poligraph, which connects the public record, starting with Canada.">
   <meta property="og:title" content="Voracity Labs">
   <meta property="og:description" content="At a profit if we can; at a loss if we must.">
   <meta property="og:url" content="https://voracitylabs.com/">
   <meta property="og:image" content="https://voracitylabs.com/assets/og-image.png">
   <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fafbfb">
+  <link rel="canonical" href="https://voracitylabs.com/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
-  <script type="module" src="js/main.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&family=STIX+Two+Text:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=5">
+  <script type="module" src="js/main.js?v=5"></script>
 </head>
 <body>
-  <!-- Brand wordmark, defined once and reused via <use>. -->
-  <svg class="sprite" aria-hidden="true" focusable="false">
-    <symbol id="vl-logo" viewBox="-6 -6 1236 112">
-        <g fill="currentColor">
-          <polygon points="0,0 14,0 40,65 66,0 80,0 40,100"/>
-          <polygon points="328,100 342,100 368,35 394,100 408,100 368,0"/>
-          <polygon points="936,100 941.4,100 976,13.5 1010.6,100 1016,100 976,0"/>
-        </g>
-        <g fill="none" stroke="currentColor" stroke-linejoin="miter">
-          <g stroke-width="13">
-            <circle cx="157" cy="50" r="44.5"/>
-            <path d="M240.5 0V100M240.5 6.5H270A24 24 0 0 1 270 54.5H240.5M268 54.5L300 100"/>
-            <path d="M516.5 18.5A44.5 44.5 0 1 0 516.5 81.5"/>
-            <path d="M553.5 0V100M586 6.5H666M626 6.5V100M697 0L737 52L777 0M737 52V100"/>
-          </g>
-          <path stroke-width="5" d="M842.5 0V97.5H900M1054.5 0V100M1054.5 2.5H1086A22.75 22.75 0 0 1 1086 48H1054.5M1054.5 48H1090A24.75 24.75 0 0 1 1090 97.5H1054.5M1219 14C1209 4 1197 0 1185 0C1167 0 1157 11 1157 25C1157 40 1169 46 1187 50C1207 54 1221 61 1221 76C1221 91 1207 100 1187 100C1173 100 1161 95 1153 85"/>
-        </g>
-    </symbol>
-  </svg>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header" data-scrolled="false">
-    <div class="brand">
-      <a class="wordmark" href="#top" aria-label="Voracity Labs" data-close-panel>
-        <img class="wordmark-logo" src="assets/logo-wordmark.png" width="469" height="49" alt="Voracity Labs">
-      </a>
-      <p class="brand-tagline">at a profit if we can; at a loss if we must</p>
-    </div>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" hidden>Menu</button>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Voracity Labs, top of page">
+      <img class="brand-mark" src="assets/mark-small.svg" width="43" height="42" alt="">
+      <img class="brand-word" src="assets/logo-wordmark.png" width="469" height="49" alt="">
+    </a>
     <nav aria-label="Primary">
-      <ul id="nav-links">
-        <li><a href="#mission" data-panel>mission</a></li>
-        <li><a href="#projects" data-panel>projects</a></li>
-        <li><a href="#blog" data-panel>blog</a></li>
-        <li><a href="#contact">contact</a></li>
-      </ul>
+      <a href="#poligraph">Poligraph</a>
+      <a href="#mission">Mission</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <main id="main" tabindex="-1">
-    <section id="top" class="hero" aria-label="Voracity Labs" data-panel-stage>
-      <canvas class="hero-canvas" aria-hidden="true" tabindex="-1"></canvas>
-      <h1 class="visually-hidden">Voracity Labs</h1>
-
-      <div class="panel-rail">
-        <article id="mission" class="panel" tabindex="-1" aria-labelledby="mission-h" aria-hidden="true">
-          <h2 id="mission-h">Mission</h2>
-          <p class="panel-lead">lorem ipsum change add more detail</p>
-
-          <p>Voracity Labs is an independent software and AI lab founded by <a href="#founder-mark" class="founder-jump" data-founder="mark">Mark Mu</a> and <a href="#founder-gabriel" class="founder-jump" data-founder="gabriel">Gabriel You</a>. Developer passionate about interdiscplinary software developement with interests in Bioinformatics and Distributed Computing. Currently working as a Cloud consultant. </p>
-
-          <h3>Problem before paradigm</h3>
-          <p>lorem ipsum change add more detail</p>
-
-          <h3>Engineering beyond the prototype</h3>
-          <p>Correctness, security, reliability, and maintainability are prerequisites for serious software, not refinements reserved for later. We draw inspiration from Google’s <a href="https://sre.google/" target="_blank" rel="noopener noreferrer">Site Reliability Engineering</a> practices, which treat availability, latency, capacity, and performance as measurable engineering concerns, and NIST’s <a href="https://csrc.nist.gov/pubs/sp/800/218/final" target="_blank" rel="noopener noreferrer">Secure Software Development Framework</a>, which integrates security throughout the software development lifecycle.</p>
-          <p>We approach implementation with the same discipline: explicit assumptions, defensible design decisions, systematic testing, and scrutiny of failure modes. A successful demonstration establishes feasibility; robust engineering establishes utility.</p>
-
-          <h3>What is AI to us?</h3>
-          <p>We regard artificial intelligence as a powerful engineering discipline, not a universal solution. <a href="https://research.google/pubs/dora-2025-state-of-ai-assisted-software-development-report/" target="_blank" rel="noopener noreferrer">Google’s 2025 DORA research</a> characterizes AI as an amplifier of existing organizational strengths and dysfunctions, emphasizing that its benefits depend on the environment in which it is deployed.</p>
-          <p>Independent evidence reinforces the need for empirical evaluation. In a 2025 randomized controlled trial, <a href="https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf" target="_blank" rel="noopener noreferrer">METR</a> found that early-2025 AI coding tools increased task completion times by 19% for experienced developers working in familiar, mature open-source repositories. The finding is specific to that study, not a universal verdict on AI-assisted development. Its significance lies in the distinction between perceived productivity and measured performance.</p>
-          <p>We therefore evaluate AI systems by what they demonstrably accomplish, not by their apparent sophistication, benchmark reputation, or adoption alone.</p>
-
-          <h3>Evidence over assertion</h3>
-          <p>lorem ipsum change add more detail</p>
-
-          <div class="founders" aria-label="Founders">
-            <article class="founder" id="founder-mark" tabindex="-1">
-              <figure class="founder-photo">
-                <img src="assets/mark-mu.svg" width="320" height="320" alt="Portrait of Mark Mu" loading="lazy">
-              </figure>
-              <div class="founder-body">
-                <h3 class="founder-name">Mark Mu</h3>
-                <p class="founder-role">Co-founder</p>
-                <p>Post Quantum Cryptographer and Cryptographic Engineer working contract at startups with seed $50 million+ funding and fortune 500 companies.</p>
-              </div>
-            </article>
-            <article class="founder" id="founder-gabriel" tabindex="-1">
-              <figure class="founder-photo">
-                <img src="assets/gabriel-you.svg" width="320" height="320" alt="Portrait of Gabriel You" loading="lazy">
-              </figure>
-              <div class="founder-body">
-                <h3 class="founder-name">Gabriel You</h3>
-                <p class="founder-role">Co-founder</p>
-                <p>lore ipsum change add more detail</p>
-              </div>
-            </article>
-          </div>
-        </article>
-
-        <article id="projects" class="panel" tabindex="-1" aria-labelledby="projects-h" aria-hidden="true">
-          <h2 id="projects-h">Projects</h2>
-          <ul class="project-list">
-            <li>
-              <div class="project-card is-placeholder">
-                <div class="project-card-main">
-                  <h3 class="project-card-title">Project ?</h3>
-                  <p class="project-card-desc">foo bar</p>
-                <span class="project-card-meta">
-                  <span class="project-status">soon</span>
-                  <span class="project-arrow" aria-hidden="true">→</span>
-                </span>
-              </div>
-            </li>
-            <li>
-              <div class="project-card is-placeholder">
-                <div class="project-card-main">
-                  <h3 class="project-card-title">Project ?</h3>
-                  <p class="project-card-desc">foo bar</p>
-                </div>
-                <span class="project-card-meta">
-                  <span class="project-status">soon</span>
-                  <span class="project-arrow" aria-hidden="true">→</span>
-                </span>
-              </div>
-            </li>
-            <li>
-              <div class="project-card is-placeholder">
-                <div class="project-card-main">
-                  <h3 class="project-card-title">Project ?</h3>
-                  <p class="project-card-desc">foo bar</p>
-                </div>
-                <span class="project-card-meta">
-                  <span class="project-status">soon</span>
-                  <span class="project-arrow" aria-hidden="true">→</span>
-                </span>
-              </div>
-            </li>
-            <li>
-              <a class="project-card" href="https://github.com/voracity-labs" target="_blank" rel="noopener noreferrer">
-                <div class="project-card-main">
-                  <h3 class="project-card-title">Open repositories</h3>
-                  <p class="project-card-desc">Public code under the Voracity Labs org on GitHub.</p>
-                </div>
-                <span class="project-card-meta">
-                  <span class="project-status is-live">github</span>
-                  <span class="project-arrow" aria-hidden="true">→</span>
-                </span>
-              </a>
-            </li>
-          </ul>
-        </article>
-
-        <article id="blog" class="panel" tabindex="-1" aria-labelledby="blog-h" aria-hidden="true">
-          <h2 id="blog-h">Blog</h2>
-          <!--
-            Add posts by editing this list (and optionally creating posts/<slug>.html).
-            Replace a .is-placeholder div with an <a class="post-card" href="posts/....html"> when live.
-          -->
-          <ul class="post-list">
-            <li>
-              <div class="post-card is-placeholder">
-                <time class="post-card-date" datetime="2026-10-25">2026-10-25</time>
-                <div class="post-card-main">
-                  <h3 class="post-card-title">?</h3>
-                  <p class="post-card-desc">?</p>
-                </div>
-                <span class="post-card-meta">
-                  <span class="post-status">draft</span>
-                  <span class="post-arrow" aria-hidden="true">→</span>
-                </span>
-              </div>
-            </li>
-            <li>
-              <div class="post-card is-placeholder">
-                <time class="post-card-date" datetime="2026-10-25">2026-10-25</time>
-                <div class="post-card-main">
-                  <h3 class="post-card-title">?</h3>
-                  <p class="post-card-desc">?</p>
-                </div>
-                <span class="post-card-meta">
-                  <span class="post-status">draft</span>
-                  <span class="post-arrow" aria-hidden="true">→</span>
-                </span>
-              </div>
-            </li>
-            <li>
-              <div class="post-card is-placeholder">
-                <time class="post-card-date" datetime="2026-10-24">2026-10-24</time>
-                <div class="post-card-main">
-                  <h3 class="post-card-title">A New Start</h3>
-                  <p class="post-card-desc">As good of time as any!</p>
-                </div>
-                <span class="post-card-meta">
-                  <span class="post-status">draft</span>
-                  <span class="post-arrow" aria-hidden="true">→</span>
-                </span>
-              </div>
-            </li>
-            <li>
-              <a class="post-card" href="posts/example.html">
-                <time class="post-card-date" datetime="2026-01-01">2026-01-01</time>
-                <div class="post-card-main">
-                  <h3 class="post-card-title">Example post layout</h3>
-                  <p class="post-card-desc">Template page showing how a finished note is linked from this list.</p>
-                </div>
-                <span class="post-card-meta">
-                  <span class="post-status is-live">read</span>
-                  <span class="post-arrow" aria-hidden="true">→</span>
-                </span>
-              </a>
-            </li>
-          </ul>
-        </article>
+    <section id="top" class="hero" aria-labelledby="motto">
+      <canvas id="mark" aria-hidden="true"></canvas>
+      <div class="hero-words">
+        <h1 id="motto"><span>At a profit </span><span>if we can; </span><span>at a loss </span><span>if we must.</span></h1>
+        <p class="lead">Voracity Labs builds software ventures. The first is <a href="#poligraph">Poligraph</a>, which connects the public record, starting with Canada.</p>
       </div>
-
-      <div class="link-preview" id="link-preview" hidden aria-hidden="true">
-        <img class="link-preview-photo" src="" alt="" width="72" height="72" hidden>
-        <div class="link-preview-text">
-          <p class="link-preview-kicker"></p>
-          <p class="link-preview-title"></p>
-          <p class="link-preview-desc"></p>
-        </div>
-      </div>
-
-      <div class="panel-indicator" role="tablist" aria-label="Mission, projects, and blog">
-        <button type="button" class="panel-indicator-item" role="tab" aria-controls="mission" aria-selected="false" data-panel-dot="mission">
-          <span class="visually-hidden">Mission</span>
-          <span class="panel-indicator-track" aria-hidden="true"><span class="panel-indicator-fill"></span></span>
-        </button>
-        <button type="button" class="panel-indicator-item" role="tab" aria-controls="projects" aria-selected="false" data-panel-dot="projects">
-          <span class="visually-hidden">Projects</span>
-          <span class="panel-indicator-track" aria-hidden="true"><span class="panel-indicator-fill"></span></span>
-        </button>
-        <button type="button" class="panel-indicator-item" role="tab" aria-controls="blog" aria-selected="false" data-panel-dot="blog">
-          <span class="visually-hidden">Blog</span>
-          <span class="panel-indicator-track" aria-hidden="true"><span class="panel-indicator-fill"></span></span>
-        </button>
+      <div class="hero-mark">
+        <div id="stage"><noscript><img src="assets/logo-mark.webp" width="800" height="764" alt="The Voracity Labs mark"></noscript></div>
       </div>
     </section>
 
-    <section id="contact" tabindex="-1" aria-labelledby="contact-h">
-      <div class="contact-shell">
-        <h2 id="contact-h">Contact</h2>
-        <p class="contact-lead">Start a conversation when you have a real problem worth solving.</p>
+    <section id="poligraph" class="sheet" aria-labelledby="poligraph-h">
+      <span id="projects"></span>
+      <div class="sheet-in">
+        <div class="sheet-words">
+          <h2 id="poligraph-h">Poligraph connects the public record</h2>
+          <p><a class="src" href="https://www.parl.ca/legisinfo/en/bills">Bills</a>, <a class="src" href="https://www.ourcommons.ca/Members/en/votes">votes</a>, <a class="src" href="https://gazette.gc.ca/accueil-home-eng.html">regulations</a> and <a class="src" href="https://lobbycanada.gc.ca/en/">lobbying records</a> are all public, and each lives on a separate website. Poligraph brings them into one graph.</p>
+          <p>Businesses say what they care about. It finds the politicians whose record bears on it, with the source beside every line.</p>
+          <p class="status">Our first venture, in development. It starts with Canada; the United States and other countries come next.</p>
+        </div>
 
-        <form class="contact-form" action="#" method="post" novalidate>
-          <div class="contact-field">
-            <label for="contact-name">Name</label>
-            <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Your name">
+        <figure class="record" aria-labelledby="record-h">
+          <figcaption>
+            <h3 id="record-h">How did the House vote on Bill C-5?</h3>
+            <p>It depends which half you mean. Third reading was split into two votes, ten minutes apart, on 20 June 2025. Each dot is one recorded ballot.</p>
+          </figcaption>
+          <p class="rec-node rec-bill"><a class="src" href="https://www.parl.ca/legisinfo/en/bill/45-1/c-5">Bill C-5</a><span>sponsored by Dominic LeBlanc</span></p>
+          <div class="rec-votes">
+            <div class="rec-vote">
+              <p class="rec-node"><a class="src" href="https://www.ourcommons.ca/Members/en/votes/45/1/33">Vote 33</a><span>Part 1, Free Trade and Labour Mobility in Canada Act</span></p>
+              <div class="ballots" data-yea="335" data-nay="1" aria-hidden="true"></div>
+              <p class="tally"><b>335</b> yea, <b>1</b> nay</p>
+            </div>
+            <div class="rec-vote">
+              <p class="rec-node"><a class="src" href="https://www.ourcommons.ca/Members/en/votes/45/1/34">Vote 34</a><span>Part 2, Building Canada Act</span></p>
+              <div class="ballots" data-yea="306" data-nay="31" aria-hidden="true"></div>
+              <p class="tally"><b>306</b> yea, <b>31</b> nay</p>
+            </div>
           </div>
-          <div class="contact-field">
-            <label for="contact-email">Email</label>
-            <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
-          </div>
-          <div class="contact-field contact-field-message">
-            <label for="contact-message">Message</label>
-            <textarea id="contact-message" name="message" rows="4" placeholder="What are you trying to solve?"></textarea>
-          </div>
-          <button type="button" class="contact-send">
-            Send
-            <span class="contact-send-arrow" aria-hidden="true">→</span>
-          </button>
-        </form>
+          <p class="rec-node rec-law"><a class="src" href="https://www.parl.ca/documentviewer/en/45-1/bill/C-5/royal-assent">Statutes of Canada 2025, c. 2</a><span>royal assent, 26 June 2025</span></p>
+          <p class="rec-note">Example assembled by hand from the linked pages.</p>
+        </figure>
       </div>
+    </section>
+
+    <section id="mission" class="mission" aria-labelledby="mission-h">
+      <canvas aria-hidden="true"></canvas>
+      <div class="ideas">
+        <h2 id="mission-h" class="visually-hidden">Mission</h2>
+        <div class="idea"><div>
+        <h3>Problem before paradigm</h3>
+        <p>Every venture starts with a question someone has and can’t answer. The technology is whatever answers it.</p>
+        </div></div>
+        <div class="idea"><div>
+        <h3>Engineering beyond the prototype</h3>
+        <p>A demo shows that something can work. To keep it working, we borrow from Google’s <a class="src" href="https://sre.google/">Site Reliability Engineering</a> and NIST’s <a class="src" href="https://csrc.nist.gov/pubs/sp/800/218/final">Secure Software Development Framework</a>.</p>
+        </div></div>
+        <div class="idea"><div>
+        <h3>What is AI to us?</h3>
+        <p>One engineering tool among several. <a class="src" href="https://research.google/pubs/dora-2025-state-of-ai-assisted-software-development-report/">DORA’s 2025 research</a> calls it an amplifier: it magnifies what an organization already does well, and what it does badly.</p>
+        </div></div>
+        <div class="idea"><div>
+        <h3>Evidence over assertion</h3>
+        <p>In 2025, METR found that AI tools made experienced developers <a class="src" href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/">19% slower</a>. In 2026 it wrote that its <a class="src" href="https://metr.org/blog/2026-02-24-uplift-update/">newer data was unreliable</a>, and that developers were probably faster by then. We cite both.</p>
+        <p class="visually-hidden">METR’s estimates of the change in task time with AI tools: early 2025 study, 19% longer, confidence interval 2% to 39% longer; follow-up with the same developers, 18% shorter, interval 38% shorter to 9% longer; follow-up with new developers, 4% shorter, interval 15% shorter to 9% longer.</p>
+        </div></div>
+      </div>
+    </section>
+
+    <section id="sources" class="graph" aria-labelledby="sources-h">
+      <canvas aria-hidden="true"></canvas>
+      <h2 id="sources-h">Sources</h2>
+      <!-- Hover cards are read from this list. On wide screens js/graph.js lays it out as a graph:
+           data-at is a point's position in per cent, data-to the sources it connects to. -->
+      <ol>
+        <li data-id="legis" data-at="35 17" data-to="c5" data-title="LEGISinfo"><a href="https://www.parl.ca/legisinfo/en/bills">LEGISinfo</a> <span>Parliament of Canada. Every bill, its sponsor and its progress.</span></li>
+        <li data-id="votes" data-at="56 12" data-to="v33 v34" data-title="Recorded votes"><a href="https://www.ourcommons.ca/Members/en/votes">Recorded votes</a> <span>House of Commons. Each division, with every member’s ballot.</span></li>
+        <li data-id="gazette" data-at="8 47" data-to="legis" data-title="Canada Gazette"><a href="https://gazette.gc.ca/accueil-home-eng.html">Canada Gazette</a> <span>The official newspaper of the Government of Canada, where new and proposed regulations are published.</span></li>
+        <li data-id="lobby" data-at="20 70" data-to="gazette" data-title="Registry of Lobbyists"><a href="https://lobbycanada.gc.ca/en/">Registry of Lobbyists</a> <span>Office of the Commissioner of Lobbying of Canada. Registrations and monthly communication reports.</span></li>
+        <li data-id="c5" data-at="41 41" data-to="v33 v34" data-title="Bill C-5, 45th Parliament, 1st session"><a href="https://www.parl.ca/legisinfo/en/bill/45-1/c-5">Bill C-5</a> <span>LEGISinfo. The One Canadian Economy Act, its sponsor and its dates.</span></li>
+        <li data-id="v33" data-at="55 31" data-to="law" data-title="Vote 33, 20 June 2025"><a href="https://www.ourcommons.ca/Members/en/votes/45/1/33">Vote 33</a> <span>House of Commons. Third reading of Part 1: 335 yea, 1 nay, 2 paired.</span></li>
+        <li data-id="v34" data-at="60 47" data-to="law" data-title="Vote 34, 20 June 2025"><a href="https://www.ourcommons.ca/Members/en/votes/45/1/34">Vote 34</a> <span>House of Commons. Third reading of Part 2: 306 yea, 31 nay, 2 paired.</span></li>
+        <li data-id="law" data-at="50 65" data-to="" data-title="Bill C-5 as enacted"><a href="https://www.parl.ca/documentviewer/en/45-1/bill/C-5/royal-assent">Statutes of Canada 2025, c.&nbsp;2</a> <span>Parliament of Canada. The text that received royal assent.</span></li>
+        <li data-id="sre" data-at="77 17" data-to="ssdf" data-title="Site Reliability Engineering"><a href="https://sre.google/">Site Reliability Engineering</a> <span>Google. “What you get when you treat operations as if it’s a software problem.”</span></li>
+        <li data-id="ssdf" data-at="74 35" data-to="dora" data-title="Secure Software Development Framework"><a href="https://csrc.nist.gov/pubs/sp/800/218/final">Secure Software Development Framework</a> <span>NIST SP 800-218. Practices for reducing vulnerabilities in released software.</span></li>
+        <li data-id="dora" data-at="84 54" data-to="metr25" data-title="State of AI-assisted Software Development"><a href="https://research.google/pubs/dora-2025-state-of-ai-assisted-software-development-report/">DORA 2025</a> <span>DORA, 2025. Survey responses from nearly 5,000 technology professionals.</span></li>
+        <li data-id="metr25" data-at="70 70" data-to="metr26" data-title="Early-2025 AI and experienced open-source developers"><a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/">METR, 2025</a> <span>METR, July 2025. A randomized trial; tasks took 19% longer with AI tools.</span></li>
+        <li data-id="metr26" data-at="84 85" data-to="" data-title="We are changing our developer productivity experiment design"><a href="https://metr.org/blog/2026-02-24-uplift-update/">METR, 2026</a> <span>METR, February 2026. Why the follow-up data is only weak evidence.</span></li>
+      </ol>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-bar">
-      <p>&copy; <span data-year>2025</span> Voracity Labs</p>
-      <ul class="social-links" aria-label="Social links">
-        <li>
-          <a href="https://github.com/voracity-labs" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-            <svg class="social-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-          </a>
-        </li>
-        <li>
-          <a href="https://www.linkedin.com/company/voracity-labs" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-            <svg class="social-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          </a>
-        </li>
-      </ul>
+  <footer id="contact" class="site-footer" tabindex="-1" aria-labelledby="contact-h">
+    <div class="footer-in">
+      <div class="footer-left">
+        <div class="footer-words">
+          <h2 id="contact-h">Bring us a real problem</h2>
+          <p>Write to us on <a href="https://www.linkedin.com/company/voracity-labs">LinkedIn</a>. Our public code is on <a href="https://github.com/voracity-labs">GitHub</a>.</p>
+        </div>
+        <div id="founders" class="founders">
+          <article class="founder" id="founder-mark" tabindex="-1">
+            <div class="portrait" aria-hidden="true">MM</div>
+            <div>
+              <h3>Mark Mu</h3>
+              <p class="role">Co-founder</p>
+              <p>Post-quantum cryptographer and cryptographic engineer, on contract with startups that have raised seed funding of $50 million or more and with Fortune 500 companies.</p>
+            </div>
+          </article>
+          <article class="founder" id="founder-gabriel" tabindex="-1">
+            <div class="portrait" aria-hidden="true">GY</div>
+            <div>
+              <h3>Gabriel You</h3>
+              <p class="role">Co-founder</p>
+              <p>Developer passionate about interdisciplinary software development, with interests in bioinformatics and distributed computing. Currently working as a cloud consultant.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <section id="blog" class="footer-blog" aria-labelledby="blog-h">
+        <h2 id="blog-h">Blog</h2>
+        <!-- To publish: copy a file in posts/, then add a row here, newest first. -->
+        <ul>
+          <li>
+            <a href="posts/the-mark.html">Why our logo is a weather model</a>
+            <p>Three equations from a 1963 weather paper, and the shape they draw.</p>
+            <time datetime="2026-12-15">15 December 2026</time>
+          </li>
+        </ul>
+      </section>
+      <div class="footer-mark" role="img" aria-label="The Voracity Labs mark"></div>
+      <div class="legal">
+        <p>&copy; <span data-year>2026</span> Voracity Inc.</p>
+      </div>
     </div>
   </footer>
+
+  <div id="card" class="card" hidden></div>
 </body>
 </html>
