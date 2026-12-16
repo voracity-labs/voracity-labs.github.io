@@ -1,6 +1,6 @@
 // Dev-only: node tools/make-assets.mjs
 // Writes the favicon and the small header mark as SVG.
-// assets/logo-mark.webp is the original logo artwork and is not generated.
+// assets/logo.webp is the original logo artwork and is not generated.
 
 import { writeFileSync } from 'node:fs';
 import { orbit, strokes } from '../js/lib/lorenz.js';

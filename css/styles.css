@@ -194,10 +194,10 @@ h1 { font-size: clamp(3rem, 1.4rem + 5.2vw, 6.25rem); line-height: 0.96; letter-
 .footer-left { grid-area: left; }
 .footer-words p { margin-top: 1.25rem; max-width: 30rem; font-size: 1.1875rem; }
 .footer-mark {
-  grid-area: mark; justify-self: end; width: min(100%, 34rem); aspect-ratio: 800 / 764;
+  grid-area: mark; justify-self: end; width: min(100%, 34rem); aspect-ratio: 1100 / 1049;
   background: #fff;
-  -webkit-mask: url("../assets/logo-mark.webp") center / contain no-repeat;
-  mask: url("../assets/logo-mark.webp") center / contain no-repeat;
+  -webkit-mask: url("../assets/logo.webp") center / contain no-repeat;
+  mask: url("../assets/logo.webp") center / contain no-repeat;
 }
 .founders { display: grid; gap: 1.75rem; max-width: 36rem; margin-top: 3rem; }
 .founder { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: 1.25rem; align-items: start; }

@@ -29,7 +29,7 @@ safely('mission', () => {
 });
 safely('graph', () => initGraph($('#sources'), $('#sources canvas')));
 if (!safely('mark', () => initMark($('#mark'), $('#stage'), $('.hero-words')))) {
-  $('#stage').append(Object.assign(new Image(), { src: 'assets/logo-mark.webp', alt: 'The Voracity Labs mark' }));
+  $('#stage').append(Object.assign(new Image(), { src: 'assets/logo.webp', alt: 'The Voracity Labs mark' }));
 }
 
 // The header names the section being read, and turns black over the black ones.
